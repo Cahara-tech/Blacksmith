@@ -1,0 +1,83 @@
+h1
+{
+    background-color: #e0e3e6;
+    font-family: Georgia, serif;
+    text-align: center;
+    color: #003152;
+    font-size: 75px;
+    border-style: groove;
+    border-width: 6px;
+    border-color: Black;
+	text-shadow:5px 5px grey;
+}
+h2
+{
+	border-style:groove;
+	border-width:5px;
+	text-align:center;
+	border-color: Black;
+	background-color: #e0e3e6;
+	font-family: Georgia, serif;
+
+	
+}
+h3
+{
+	border-style:groove;
+	border-width:5px;
+	text-align:center;
+	border-color: Black;
+	background-color: #e0e3e6;
+	font-family: Georgia, serif;
+
+	
+}
+h4
+{
+    background-color: #e0e3e6;
+    font-family: Georgia, serif;
+    text-align: center;
+    color: #003152;
+    font-size: 50px;
+    border-style: groove;
+    border-width: 6px;
+    border-color: Black;
+}
+h5
+{
+    background-color: #e0e3e6;
+    font-family: Georgia, serif;
+    text-align: center;
+    color: #003152;
+    font-size: 50px;
+    border-style: groove;
+    border-width: 6px;
+    border-color: Black;
+	margin-top: 10px;
+	
+}
+
+h6
+{
+	border-style:groove;
+	border-width:5px;
+	text-align:center;
+	border-color: Black;
+	background-color: #e0e3e6;
+	font-family: Georgia, serif;
+    margin-left: 300px;
+
+	
+}
+#right
+{
+	border-style:groove;
+	border-width:5px;
+	text-align:center;
+	border-color: Black;
+	background-color: #e0e3e6;
+	font-family: Georgia, serif;
+    margin-right: 300px;
+
+
+}
